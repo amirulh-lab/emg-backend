@@ -1,0 +1,5 @@
+User ID: 7
+Email: wakakiYesus@gmail.com
+Club Used: Driver
+Prediction: Good Swing
+Features (RMS): 0.2068389177851807, 0.20955684186190812, 0.20623362295530984, 0.07100806638531104

@@ -1,0 +1,5 @@
+User ID: 7
+Email: wakakiYesus@gmail.com
+Club Used: Iron 7
+Prediction: Needs Improvement
+Features (RMS): 0.3, 0.4, 0.2, 0.5

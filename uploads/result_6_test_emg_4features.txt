@@ -1,0 +1,5 @@
+User ID: 6
+Email: airil@gmail.com
+Club Used: Driver
+Prediction: Needs Improvement
+Features (RMS): 0.3, 0.4, 0.2, 0.5
